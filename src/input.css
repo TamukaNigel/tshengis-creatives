@@ -107,9 +107,22 @@
         hover:bg-brand-burgundy hover:text-white;
     }
 
+    /* =================================
+    GLOBAL SECTION HEADING
+    ================================= */
+
     .section-heading {
-        @apply text-4xl md:text-5xl
-        font-display text-brand-charcoal;
+        @apply font-display
+            text-4xl sm:text-5xl lg:text-[3.5rem]
+            font-medium
+            text-brand-burgundy
+            leading-[1.05]
+            tracking-tight
+            mt-3;
+    }
+
+    .section-heading--charcoal {
+        @apply text-brand-charcoal;
     }
 
     /* =================================
@@ -184,7 +197,6 @@
     .nav-link:hover::after {
         transform: scaleX(1);
     }
-
 
     /* =================================
     ACTIVE PAGE STATE
@@ -662,20 +674,6 @@
             leading-relaxed;
     }
 
-
-    /* Main section heading */
-
-    .featured-section-heading {
-        @apply font-display
-            text-4xl sm:text-5xl lg:text-[3.5rem]
-            font-medium
-            text-brand-burgundy
-            leading-[1.05]
-            tracking-tight
-            mt-3;
-    }
-
-
     /* Section introduction */
 
     .featured-section-description {
@@ -855,6 +853,156 @@
             hover:text-brand-white;
     }
 
+    /* =================================
+    SECTION 02: OUR STORY
+    ================================= */
+
+    .our-story-section {
+        @apply bg-brand-lilac/25
+            overflow-hidden;
+    }
+
+
+    /* =================================
+    OUR STORY GRID
+    ================================= */
+
+    .our-story-grid {
+        @apply grid grid-cols-1
+            lg:grid-cols-2
+            items-center
+            gap-10 md:gap-12 lg:gap-20;
+    }
+
+
+    /* =================================
+    STUDIO IDENTITY IMAGE
+    ================================= */
+
+    .our-story-image {
+        @apply w-full
+            max-w-[420px]
+            mx-auto
+            order-2 lg:order-1;
+
+        --card-padding: 16px;
+        --card-aspect-ratio: 1 / 1;
+    }
+
+    /* Studio image presentation */
+
+    .our-story-image .image-card-media {
+        @apply bg-brand-blush;
+    }
+
+    .our-story-image .image-card-media img {
+        @apply object-contain;
+    }
+
+    .our-story-image .image-card-caption {
+        @apply pt-3 pb-0;
+    }
+
+    /* =================================
+    OUR STORY CONTENT
+    ================================= */
+
+    .our-story-content {
+        @apply flex flex-col
+            items-start
+            w-full
+            min-w-0
+            max-w-xl
+            mx-auto
+            order-1 lg:order-2;
+    }
+
+
+    /* Section header */
+
+    .our-story-header {
+        @apply w-full mb-4;
+    }
+
+    /* =================================
+    BRAND STORY DESCRIPTION
+    ================================= */
+
+    .our-story-description {
+        @apply flex flex-col
+            gap-4
+            font-body
+            text-[13px] lg:text-sm
+            font-normal
+            leading-[1.85]
+            text-brand-charcoal/75;
+    }
+
+    .our-story-description p {
+        @apply m-0;
+    }
+
+    /* =================================
+    OUR STORY STATEMENT
+    ================================= */
+
+    .our-story-statement {
+        @apply font-display
+            text-lg md:text-xl
+            font-medium italic
+            text-brand-burgundy
+            leading-relaxed
+            mt-5;
+    }
+
+    /* =================================
+    OUR STORY ACTION LINK
+    ================================= */
+
+    .our-story-link {
+        @apply inline-flex
+            items-center
+            justify-center
+            gap-2
+            w-fit
+            border border-brand-burgundy
+            text-brand-burgundy
+            font-body
+            text-xs
+            font-medium
+            px-4 py-3
+            mt-4
+            transition-colors
+            duration-300
+            hover:bg-brand-burgundy
+            hover:text-brand-white;
+    }
+
+
+    /* Button arrow */
+
+    .our-story-link svg {
+        @apply w-3.5 h-3.5
+            shrink-0
+            transition-transform
+            duration-300;
+    }
+
+
+    /* Arrow hover animation */
+
+    .our-story-link:hover svg {
+        transform: translate(2px, -2px);
+    }
+
+
+    /* Keyboard accessibility */
+
+    .our-story-link:focus-visible {
+        @apply outline-2
+            outline-offset-4
+            outline-brand-burgundy;
+    }
 
     /* External link arrow */
 
@@ -876,7 +1024,686 @@
     }
 
     /* =================================
-    REDUCED MOTION ACCESSIBILITY
+        SECTION 03: SHOP BY CATEGORY
+    ================================= */
+
+    .shop-category-section {
+        @apply bg-brand-soft-ivory;
+    }
+
+
+    /* =================================
+        SECTION HEADER
+    ================================= */
+
+    .shop-category-header {
+        @apply mb-7 md:mb-8
+            max-w-4xl;
+    }
+
+
+    /* Section description */
+
+    .shop-category-description {
+        @apply font-body
+            text-[13px] lg:text-sm
+            font-normal
+            leading-relaxed
+            text-brand-charcoal/75
+            max-w-2xl
+            mt-3;
+    }
+
+    /* =================================
+        SHOP CATEGORY GRID
+    ================================= */
+
+    .shop-category-grid {
+        @apply grid grid-cols-1
+            sm:grid-cols-2
+            lg:grid-cols-3
+            items-stretch
+            gap-4 md:gap-5 lg:gap-6
+            list-none
+            m-0 p-0;
+    }
+
+    /* =================================
+        CATEGORY CARD NUMBER
+    ================================= */
+
+    .shop-category-number {
+        @apply block
+            w-full
+            font-body
+            text-[10px]
+            font-medium
+            tracking-[0.2em]
+            text-brand-burgundy
+            border-b
+            border-brand-burgundy/15
+            pb-3
+            mb-3;
+    }
+
+    /* =================================
+        CATEGORY CARD TYPOGRAPHY
+    ================================= */
+
+    .shop-category-title {
+        @apply font-display
+            text-2xl lg:text-[1.75rem]
+            font-medium
+            text-brand-burgundy
+            leading-tight;
+    }
+
+
+    /* Category description */
+
+    .shop-category-text {
+        @apply font-body
+            text-xs md:text-[13px]
+            font-normal
+            leading-[1.8]
+            text-brand-charcoal/75
+            mt-2;
+    }
+
+    /* =================================
+        SHOP CATEGORY ACTIONS
+    ================================= */
+
+    .shop-category-actions {
+        @apply flex
+            items-center
+            justify-start
+            mt-6 md:mt-7;
+    }
+
+    /* Primary action button */
+
+    .shop-category-button {
+        @apply inline-flex
+            items-center
+            justify-center
+            gap-2
+            w-fit
+            bg-brand-burgundy
+            text-brand-white
+            font-body
+            text-xs
+            font-medium
+            px-5 py-3
+            transition-colors
+            duration-300
+            hover:bg-brand-charcoal;
+    }
+
+    /* Button arrow */
+
+    .shop-category-button svg {
+        @apply w-3.5 h-3.5
+            shrink-0
+            transition-transform
+            duration-300;
+    }
+
+    /* Arrow hover animation */
+
+    .shop-category-button:hover svg {
+        transform: translate(2px, -2px);
+    }
+
+    .shop-category-card-link:focus-visible,
+    .shop-category-button:focus-visible {
+        @apply outline-2
+            outline-offset-4
+            outline-brand-burgundy;
+    }
+
+    /* =================================
+        SECTION 04: OUR CRAFT
+    ================================= */
+
+    .our-craft-section {
+        @apply bg-brand-burgundy
+            text-brand-white;
+    }
+
+
+    /* =================================
+        OUR CRAFT GRID
+    ================================= */
+
+    .our-craft-grid {
+        @apply grid grid-cols-1
+            lg:grid-cols-[0.85fr_1.15fr]
+            items-center
+            gap-10 md:gap-12 lg:gap-20;
+    }
+
+    /* =================================
+        OUR CRAFT EDITORIAL IMAGE
+    ================================= */
+
+    .our-craft-image {
+        @apply w-full
+            max-w-[460px]
+            mx-auto
+            order-2 lg:order-1;
+
+        --card-padding: 8px;
+        --card-aspect-ratio: 13 / 15;
+        --card-border: var(--color-brand-editorial);
+        --card-border-width: 1px;
+    }
+
+
+    /* Image caption adjustment */
+
+    .our-craft-image .image-card-caption {
+        @apply px-2 py-3;
+    }
+
+
+    /* Image positioning */
+
+    .our-craft-image .image-card-media img {
+        @apply object-cover object-center;
+    }
+
+    /* =================================
+        OUR CRAFT CONTENT
+    ================================= */
+
+    .our-craft-content {
+        @apply w-full
+            min-w-0
+            order-1 lg:order-2;
+    }
+
+
+    /* Section header */
+
+    .our-craft-header {
+        @apply mb-6;
+    }
+
+
+    /* Override the global eyebrow colour */
+
+    .our-craft-header .section-eyebrow {
+        @apply text-brand-ivory/90;
+    }
+
+
+    /* Override the global heading colour */
+
+    .our-craft-header .section-heading {
+        @apply text-brand-white;
+    }
+
+    /* Introduction paragraph */
+
+    .our-craft-description {
+        @apply font-body
+            text-[13px] lg:text-sm
+            font-normal
+            leading-[1.85]
+            text-brand-white/85
+            mt-5;
+    }
+
+    /* =================================
+        CRAFT VALUE HEADINGS
+    ================================= */
+
+    .craft-value-heading {
+        @apply flex items-center
+            gap-3
+            font-display
+            text-xl lg:text-2xl
+            font-medium
+            leading-tight
+            text-brand-white;
+    }
+
+    /* =================================
+        CRAFT VALUE ICONS
+    ================================= */
+
+    .craft-value-icon {
+        @apply w-6 h-6
+            lg:w-7 lg:h-7
+            shrink-0
+            text-brand-ivory;
+    }
+
+    /* =================================
+        CRAFT VALUE DESCRIPTIONS
+    ================================= */
+
+    .craft-value-description {
+        @apply font-body
+            text-xs lg:text-[13px]
+            font-normal
+            leading-[1.8]
+            text-brand-white/85
+            mt-3;
+    }
+
+    /* =================================
+        CRAFT ICON INTERACTIONS
+    ================================= */
+
+    .craft-value-icon {
+        @apply transition-transform
+            duration-300
+            ease-out;
+    }
+
+    @media (hover: hover) {
+
+        .craft-value:hover .craft-value-icon {
+            transform: translateY(-3px);
+        }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+        .craft-value-icon {
+            transition: none;
+        }
+
+        .craft-value:hover .craft-value-icon {
+            transform: none;
+        }
+
+    }
+
+    /* =================================
+        SECTION 05: FREQUENTLY ASKED QUESTIONS
+    ================================= */
+
+    .faq-section {
+        @apply bg-brand-white;
+    }
+
+    /* =================================
+        FAQ SECTION GRID
+    ================================= */
+
+    .faq-grid {
+        @apply grid grid-cols-1
+            lg:grid-cols-[0.8fr_1.2fr]
+            items-start
+            gap-10 md:gap-12 lg:gap-20;
+    }
+
+    /* =================================
+        FAQ SECTION HEADER
+    ================================= */
+
+    .faq-header {
+        @apply w-full min-w-0
+            max-w-md;
+    }
+
+    .faq-introduction {
+        @apply font-body
+            text-[13px] lg:text-sm
+            font-normal
+            leading-[1.8]
+            text-brand-charcoal/75
+            max-w-sm
+            mt-4;
+    }
+
+    /* =================================
+        FAQ ACCORDION
+    ================================= */
+
+    .faq-accordion {
+        @apply w-full min-w-0
+            border-t
+            border-brand-charcoal/15;
+    }
+
+    /* Individual FAQ item */
+
+    .faq-item {
+        @apply border-b
+            border-brand-charcoal/15;
+    }
+
+    /* =================================
+        FAQ QUESTION
+    ================================= */
+
+    .faq-question {
+        @apply flex items-center
+            justify-between
+            gap-5
+            w-full
+            py-4
+            font-body
+            text-[13px] lg:text-sm
+            font-medium
+            leading-relaxed
+            text-brand-charcoal
+            cursor-pointer
+            list-none
+            transition-colors
+            duration-300;
+    }
+
+    /* Allow long questions to wrap */
+
+    .faq-question > span:first-child {
+        @apply flex-1 min-w-0;
+    }
+
+    /* Remove the default browser disclosure icon */
+
+    .faq-question::-webkit-details-marker {
+        display: none;
+    }
+
+    .faq-question::marker {
+        content: "";
+    }
+
+    /* Question hover state */
+
+    .faq-question:hover {
+        @apply text-brand-burgundy;
+    }
+
+    /* =================================
+        FAQ PLUS AND MINUS ICON
+    ================================= */
+
+    .faq-icon {
+        @apply relative inline-block
+            w-4 h-4
+            shrink-0
+            text-brand-burgundy;
+    }
+
+    /* Horizontal line */
+
+    .faq-icon::before {
+        content: "";
+
+        position: absolute;
+        top: 50%;
+        left: 50%;
+
+        width: 12px;
+        height: 1px;
+
+        background-color: currentColor;
+
+        transform: translate(-50%, -50%);
+    }
+
+    /* Vertical line */
+
+    .faq-icon::after {
+        content: "";
+
+        position: absolute;
+        top: 50%;
+        left: 50%;
+
+        width: 1px;
+        height: 12px;
+
+        background-color: currentColor;
+
+        transform: translate(-50%, -50%) scaleY(1);
+
+        transition: transform 250ms ease,
+                    opacity 250ms ease;
+    }
+
+    /* Change the plus to a minus when open */
+
+    .faq-item[open] .faq-icon::after {
+        transform: translate(-50%, -50%) scaleY(0);
+
+        opacity: 0;
+    }
+
+    /* =================================
+        FAQ ANSWER
+    ================================= */
+
+    .faq-answer {
+        @apply font-body
+            text-[13px] lg:text-sm
+            font-normal
+            leading-[1.8]
+            text-brand-charcoal/75
+            pb-5 pr-6;
+    }
+
+    .faq-answer p {
+        @apply m-0;
+    }
+
+
+    /* FAQ links */
+
+    .faq-answer a {
+        @apply inline-block
+            text-brand-burgundy
+            font-medium
+            text-xs
+            mt-3
+            underline
+            underline-offset-4
+            decoration-brand-burgundy/40
+            transition-colors
+            duration-300;
+    }
+
+    .faq-answer a:hover {
+        @apply text-brand-charcoal
+            decoration-brand-charcoal;
+    }
+
+
+    /* Reduce spacing between the open question and answer */
+
+    .faq-item[open] .faq-question {
+        @apply pb-2;
+    }
+
+    /* =================================
+        FAQ OPENING ANIMATION
+    ================================= */
+
+    .faq-item[open] .faq-answer {
+        animation: faqReveal 300ms ease-out both;
+    }
+
+    /* =================================
+        FAQ ACCESSIBILITY
+    ================================= */
+
+    .faq-question:focus-visible,
+    .faq-answer a:focus-visible {
+        @apply outline-2
+            outline-offset-4
+            outline-brand-burgundy;
+    }
+
+    /* =================================
+        SECTION 06: STAY IN TOUCH
+    ================================= */
+
+    .social-section {
+        @apply bg-brand-lilac/70;
+    }
+
+
+    /* =================================
+        SOCIAL SECTION HEADER
+    ================================= */
+
+    .social-section-header {
+        @apply max-w-5xl
+            mb-7 md:mb-8;
+    }
+
+    /* Section description */
+
+    .social-section-description {
+        @apply font-body
+            text-[13px] lg:text-sm
+            font-normal
+            leading-[1.8]
+            text-brand-charcoal/80
+            max-w-3xl
+            mt-3;
+    }
+
+    /* =================================
+        SOCIAL MEDIA GRID
+    ================================= */
+
+    .social-grid {
+        @apply grid grid-cols-1
+            md:grid-cols-2
+            lg:grid-cols-3
+            items-stretch
+            gap-4 md:gap-5 lg:gap-6
+            list-none
+            m-0 p-0;
+    }
+
+    /* =================================
+        SOCIAL MEDIA CARDS
+    ================================= */
+
+    .social-card {
+        @apply relative
+            w-full
+            min-w-0
+            bg-brand-white
+            border border-transparent
+            transition-colors
+            duration-300;
+    }
+
+    /* Entire social card is clickable */
+
+    .social-card-link {
+        @apply flex flex-col
+            justify-center
+            w-full h-full
+            px-5 py-6
+            md:px-6;
+    }
+
+    /* Card header */
+
+    .social-card-header {
+        @apply flex flex-wrap
+            items-center
+            justify-between
+            gap-x-3 gap-y-2;
+    }
+
+    /* Platform icon and name */
+
+    .social-card-identity {
+        @apply flex items-center
+            gap-3
+            min-w-0;
+    }
+
+    /* =================================
+        SOCIAL PLATFORM ICONS
+    ================================= */
+
+    .social-platform-icon {
+        @apply w-5 h-5
+            md:w-6 md:h-6
+            shrink-0
+            text-brand-burgundy
+            transition-transform
+            duration-300
+            ease-out;
+    }
+
+    /* =================================
+        SOCIAL CARD ACTIONS
+    ================================= */
+
+    .social-card-action {
+        @apply inline-flex
+            items-center
+            gap-1.5
+            shrink-0
+            font-body
+            text-[10px] xl:text-[11px]
+            font-medium
+            text-brand-burgundy
+            whitespace-nowrap;
+    }
+
+    /* External link arrow */
+
+    .social-action-arrow {
+        @apply w-3 h-3
+            shrink-0
+            transition-transform
+            duration-300
+            ease-out;
+    }
+
+    /* =================================
+        SOCIAL CARD ACCESSIBILITY
+    ================================= */
+
+    .social-card-link:focus-visible {
+        @apply outline-2
+            outline-offset-4
+            outline-brand-burgundy;
+    }
+
+    /* =================================
+        SOCIAL CARD TYPOGRAPHY
+    ================================= */
+
+    .social-card-title {
+        @apply font-display
+            text-xl xl:text-2xl
+            font-medium
+            leading-tight
+            text-brand-burgundy;
+    }
+
+
+    /* Social media username */
+
+    .social-card-handle {
+        @apply font-body
+            text-xs
+            font-normal
+            leading-relaxed
+            text-brand-charcoal/70
+            mt-2;
+
+        overflow-wrap: anywhere;
+    }
+
+    /* =================================
+        REDUCED MOTION ACCESSIBILITY
     ================================= */
 
     @media (prefers-reduced-motion: reduce) {
@@ -892,18 +1719,261 @@
             transform: none;
         }
 
+        .our-story-link,
+        .our-story-link svg {
+            transition: none;
+        }
+
+        .our-story-link:hover svg {
+            transform: none;
+        }
+
+        .image-card--interactive .image-card-media img {
+            transition: none;
+        }
+
+        .image-card--interactive:hover
+        .image-card-media img {
+            transform: none;
+        }
+
+        .hero-btn-primary,
+        .hero-btn-secondary,
+        .hero-action-arrow {
+            transition: none;
+        }
+
+        .hero-btn-primary:hover .hero-action-arrow,
+        .hero-btn-secondary:hover .hero-action-arrow {
+            transform: none;
+        }
+
+        .shop-category-card,
+        .shop-category-button,
+        .shop-category-button svg {
+            transition: none;
+        }
+
+        .shop-category-button:hover svg {
+            transform: none;
+        }
+
+        .faq-question,
+        .faq-icon::after,
+        .faq-answer a {
+            transition: none;
+        }
+
+        .faq-item[open] .faq-answer {
+            animation: none;
+        }
+
+        .faq-item::details-content {
+            transition: none;
+        }
+
+        .social-card,
+        .social-platform-icon,
+        .social-action-arrow {
+            transition: none;
+        }
+
+        .social-card-link:hover .social-platform-icon,
+        .social-card-link:hover .social-action-arrow {
+            transform: none;
+        }
+
+    }
+
+    /* =================================
+    WEBSITE FOOTER
+    ================================= */
+
+    .site-footer {
+        @apply bg-brand-charcoal
+            text-brand-white
+            font-body;
     }
 
 
-/* Subtle image zoom */
+    /* Footer container */
 
-@media (hover: hover) {
-
-    .creation-card:hover .creation-image {
-        transform: scale(1.04);
+    .footer-container {
+        @apply px-6 md:px-12 lg:px-20
+            pt-12 md:pt-16
+            pb-6;
     }
 
-}
+
+    /* Footer grid */
+
+    .footer-grid {
+        @apply grid grid-cols-1
+            sm:grid-cols-2
+            lg:grid-cols-[1.6fr_0.7fr_1fr_1.3fr]
+            items-start
+            gap-x-8 gap-y-10
+            xl:gap-x-12;
+    }
+
+    /* =================================
+        FOOTER BRAND INFORMATION
+    ================================= */
+
+    .footer-brand {
+        @apply flex flex-col
+            items-start
+            min-w-0;
+    }
+
+
+    /* Footer logo */
+
+    .footer-logo {
+        @apply inline-flex
+            items-center
+            justify-start
+            mb-4;
+    }
+
+    .footer-logo img {
+        @apply block
+            w-[120px]
+            md:w-[140px]
+            lg:w-[150px]
+            h-auto
+            object-contain;
+    }
+
+
+    /* Brand name */
+
+    .footer-brand-name {
+        @apply font-display
+            text-2xl md:text-3xl
+            font-medium
+            text-brand-white
+            leading-tight;
+    }
+
+    /* Brand slogan */
+
+    .footer-brand-slogan {
+        @apply font-display
+            text-base md:text-lg
+            font-normal italic
+            text-brand-lilac
+            leading-relaxed
+            mt-2;
+    }
+
+    /* Brand description */
+
+    .footer-brand-description {
+        @apply font-body
+            text-xs lg:text-[13px]
+            font-normal
+            leading-[1.9]
+            text-brand-white/75
+            max-w-sm
+            mt-4;
+    }
+
+    /* =================================
+        FOOTER HEADINGS
+    ================================= */
+
+    .footer-heading {
+        @apply font-body
+            text-[10px] lg:text-[11px]
+            font-medium
+            uppercase
+            tracking-[0.2em]
+            leading-relaxed
+            text-brand-white/85
+            mb-5;
+    }
+
+    /* =================================
+        FOOTER NAVIGATION
+    ================================= */
+
+    .footer-navigation {
+        @apply min-w-0;
+    }
+
+
+    /* Navigation list */
+
+    .footer-links {
+        @apply flex flex-col
+            items-start
+            gap-3
+            list-none
+            m-0 p-0;
+    }
+
+
+    /* Navigation links */
+
+    .footer-links a {
+        @apply relative inline-block
+            font-body
+            text-xs lg:text-[13px]
+            font-normal
+            leading-relaxed
+            text-brand-white/75
+            transition-colors
+            duration-300;
+    }
+
+
+    /* Link hover */
+
+    .footer-links a:hover {
+        @apply text-brand-lilac;
+    }
+
+
+    /* Animated underline */
+
+    .footer-links a::after {
+
+        content: "";
+
+        position: absolute;
+
+        left: 0;
+        bottom: -3px;
+
+        width: 100%;
+        height: 1px;
+
+        background-color: var(--color-brand-lilac);
+
+        transform: scaleX(0);
+        transform-origin: left center;
+
+        transition: transform 300ms ease;
+
+    }
+
+    /* Reveal underline */
+
+    .footer-links a:hover::after,
+    .footer-links a:focus-visible::after {
+        transform: scaleX(1);
+    }
+
+    /* Subtle image zoom */
+
+    @media (hover: hover) {
+
+        .creation-card:hover .creation-image {
+            transform: scale(1.04);
+        }
+
+    }
 
     @media (hover: hover) {
 
@@ -920,24 +1990,235 @@
             outline-brand-burgundy;
     }
 
+    /* =================================
+        FOOTER CONTACT INFORMATION
+    ================================= */
 
-    /* Respect accessibility preferences */
+    .footer-contact {
+        @apply w-full min-w-0;
+    }
+
+
+    /* Business address */
+
+    .footer-address {
+        @apply flex items-start
+            gap-2.5
+            font-body
+            text-xs lg:text-[13px]
+            font-normal not-italic
+            leading-[1.8]
+            text-brand-white/75;
+    }
+
+    /* Location icon */
+
+    .footer-address-icon {
+        @apply w-4 h-4
+            text-brand-lilac
+            shrink-0
+            mt-0.5;
+    }
+
+    /* =================================
+        FOOTER SOCIAL MEDIA
+    ================================= */
+
+    .footer-social-links {
+        @apply flex flex-wrap
+            items-center
+            gap-3
+            list-none
+            m-0 p-0
+            mt-5;
+    }
+
+
+    /* Social media icon link */
+
+    .footer-social-link {
+        @apply inline-flex
+            items-center
+            justify-center
+            w-9 h-9
+            border
+            border-brand-white/25
+            text-brand-ivory
+            transition-colors
+            duration-300;
+    }
+
+
+    /* SVG icons */
+
+    .footer-social-link svg {
+        @apply w-4 h-4
+            shrink-0
+            transition-transform
+            duration-300;
+    }
+
+
+    /* Hover interactions */
+
+    .footer-social-link:hover {
+        @apply bg-brand-lilac
+            border-brand-lilac
+            text-brand-burgundy;
+    }
+
+    .footer-social-link:hover svg {
+        transform: scale(1.1);
+    }
+
+    /* =================================
+        FOOTER GOOGLE MAP
+    ================================= */
+
+    .footer-map {
+        @apply w-full
+            m-0
+            mt-5;
+    }
+
+
+    /* Map container */
+
+    .footer-map-container {
+        @apply relative
+            w-full
+            overflow-hidden
+            border
+            border-brand-white/20;
+
+        aspect-ratio: 16 / 10;
+    }
+
+
+    /* Embedded map */
+
+    .footer-map-container iframe {
+        @apply block
+            w-full h-full
+            border-0;
+    }
+
+
+    /* Map caption */
+
+    .footer-map-caption {
+        @apply mt-3;
+    }
+
+
+    /* Google Maps external link */
+
+    .footer-map-caption a {
+        @apply inline-flex
+            items-center
+            gap-1.5
+            font-body
+            text-[10px] lg:text-[11px]
+            font-normal
+            text-brand-lilac
+            transition-colors
+            duration-300;
+    }
+
+
+    /* External arrow */
+
+    .footer-map-caption svg {
+        @apply w-3 h-3
+            shrink-0
+            transition-transform
+            duration-300;
+    }
+
+    /* Link interactions */
+
+    .footer-map-caption a:hover {
+        @apply text-brand-white;
+    }
+
+    .footer-map-caption a:hover svg {
+        transform: translate(2px, -2px);
+    }
+
+    /* =================================
+        FOOTER BOTTOM BAR
+    ================================= */
+
+    .footer-bottom {
+        @apply flex flex-col
+            sm:flex-row
+            items-center
+            justify-between
+            gap-4
+            border-t
+            border-brand-white/20
+            mt-10 md:mt-12
+            pt-6
+            text-center
+            sm:text-left;
+    }
+
+
+    /* Copyright generated by JavaScript */
+
+    .footer-copyright {
+        @apply font-body
+            text-[11px]
+            font-normal
+            leading-relaxed
+            text-brand-white/65;
+    }
+
+
+    /* Footer location */
+
+    .footer-location {
+        @apply font-body
+            text-[10px]
+            font-medium
+            uppercase
+            tracking-[0.2em]
+            text-brand-white/75;
+    }
+
+    /* =================================
+        FOOTER ACCESSIBILITY
+    ================================= */
+
+    .site-footer a:focus-visible {
+        @apply outline-2
+            outline-offset-4
+            outline-brand-lilac;
+    }
+
+    /* Respect reduced motion preferences */
 
     @media (prefers-reduced-motion: reduce) {
 
-        .image-card--interactive .image-card-media img {
+        .footer-links a,
+        .footer-links a::after,
+        .footer-social-link,
+        .footer-social-link svg,
+        .footer-map-caption a,
+        .footer-map-caption svg,
+        .footer-map-container iframe {
             transition: none;
         }
 
-        .image-card--interactive:hover
-        .image-card-media img {
+        .footer-social-link:hover svg,
+        .footer-map-caption a:hover svg {
             transform: none;
         }
 
     }
 
     /* =================================
-    MOBILE RESPONSIVENESS
+        MOBILE RESPONSIVENESS
     ================================= */
 
     @media (min-width: 768px) {
@@ -955,7 +2236,6 @@
         }
 
     }
-
 
     @media (max-width: 480px) {
 
@@ -995,25 +2275,29 @@
             height: 14px;
             width: 2px;
         }
+    }
+
+    /* =================================
+        SOCIAL CARD INTERACTIONS
+    ================================= */
+
+    @media (hover: hover) {
+
+        .social-card:hover {
+            @apply bg-brand-soft-ivory
+                border-brand-burgundy/30;
+        }
+
+        .social-card-link:hover .social-platform-icon {
+            transform: scale(1.1);
+        }
+
+        .social-card-link:hover .social-action-arrow {
+            transform: translate(2px, -2px);
+        }
 
     }
 
-        /* Respect reduced motion preferences */
-
-    @media (prefers-reduced-motion: reduce) {
-
-        .hero-btn-primary,
-        .hero-btn-secondary,
-        .hero-action-arrow {
-            transition: none;
-        }
-
-        .hero-btn-primary:hover .hero-action-arrow,
-        .hero-btn-secondary:hover .hero-action-arrow {
-            transform: none;
-        }
-
-    }
 }
 
 /* =================================
@@ -1035,7 +2319,7 @@
 }
 
 /* =================================
-   CROSS-DOCUMENT PAGE TRANSITIONS
+    CROSS-DOCUMENT PAGE TRANSITIONS
 ================================= */
 
 @view-transition {
@@ -1067,7 +2351,7 @@
 
 
 /* =================================
-   DISABLE DEFAULT ROOT ANIMATION
+    DISABLE DEFAULT ROOT ANIMATION
 ================================= */
 
 ::view-transition-old(root),
@@ -1079,7 +2363,7 @@
 
 
 /* =================================
-   PAGE EXIT TRANSITION
+    PAGE EXIT TRANSITION
 ================================= */
 
 ::view-transition-old(main-content) {
@@ -1090,7 +2374,7 @@
 
 
 /* =================================
-   PAGE ENTRANCE TRANSITION
+    PAGE ENTRANCE TRANSITION
 ================================= */
 
 ::view-transition-new(main-content) {
@@ -1123,7 +2407,7 @@
 
 
 /* =================================
-   ANIMATION KEYFRAMES
+    ANIMATION KEYFRAMES
 ================================= */
 
 @keyframes pageFadeOut {
@@ -1200,6 +2484,56 @@
     ::view-transition-new(*) {
 
         animation: none !important;
+
+    }
+
+}
+
+@keyframes faqReveal {
+
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* =================================
+   PROGRESSIVE FAQ HEIGHT ANIMATION
+================================= */
+
+@supports selector(details::details-content) {
+
+    @supports (interpolate-size: allow-keywords) {
+
+        .faq-item {
+            interpolate-size: allow-keywords;
+        }
+
+        .faq-item::details-content {
+            block-size: 0;
+            overflow: hidden;
+            opacity: 0;
+
+            transition:
+                block-size 300ms ease,
+                opacity 250ms ease,
+                content-visibility 300ms allow-discrete;
+        }
+
+        .faq-item[open]::details-content {
+            block-size: auto;
+            opacity: 1;
+        }
+
+        .faq-item[open] .faq-answer {
+            animation: none;
+        }
 
     }
 
