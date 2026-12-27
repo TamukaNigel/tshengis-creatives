@@ -661,6 +661,14 @@
         @apply min-w-0;
     }
 
+    .featured-section-header-02 {
+        @apply grid grid-cols-1
+            lg:grid-cols-[1.7fr_1fr]
+            items-center-safe
+            gap-5 lg:gap-16
+            mb-8 lg:mb-10;
+    }
+
 
     /* Reusable section eyebrow */
 
@@ -889,6 +897,16 @@
         --card-aspect-ratio: 1 / 1;
     }
 
+    .our-story-image-logo {
+        @apply w-full
+            max-w-[420px]
+            mx-auto
+            order-1 lg:order-2;
+
+        --card-padding: 16px;
+        --card-aspect-ratio: 1 / 1;
+    }
+
     /* Studio image presentation */
 
     .our-story-image .image-card-media {
@@ -917,6 +935,15 @@
             order-1 lg:order-2;
     }
 
+    .our-story-content-logo {
+        @apply flex flex-col
+            items-start
+            w-full
+            min-w-0
+            max-w-xl
+            mx-auto
+            order-2 lg:order-1;
+    }
 
     /* Section header */
 
@@ -1084,6 +1111,26 @@
             border-brand-burgundy/15
             pb-3
             mb-3;
+    }
+
+    .vision-number {
+        @apply flex
+            items-center
+            justify-start
+            w-full
+            font-body
+            text-[10px]
+            font-medium
+            tracking-[0.2em]
+            text-brand-burgundy
+            border-b
+            border-brand-burgundy/15
+            pb-3
+            mb-3;
+    }
+
+    .vision-number svg {
+        @apply size-5;
     }
 
     /* =================================
@@ -1276,6 +1323,81 @@
     .craft-value-icon {
         @apply w-6 h-6
             lg:w-7 lg:h-7
+            shrink-0
+            text-brand-ivory;
+    }
+
+    /* =================================
+        ABOUT PAGE: OUR CORE VALUES
+    ================================= */
+
+    .core-values-layout {
+        @apply grid grid-cols-1
+            lg:grid-cols-[0.85fr_1.5fr]
+            items-start
+            gap-8 md:gap-10 lg:gap-16;
+    }
+
+
+    /* Section introduction */
+
+    .core-values-header {
+        @apply w-full min-w-0;
+    }
+
+    .core-values-header .section-eyebrow {
+        @apply text-brand-ivory/90;
+    }
+
+    .core-values-header .section-heading {
+        @apply text-brand-white;
+    }
+
+
+    /* =================================
+    REUSABLE CRAFT VALUES GRID
+    ================================= */
+
+    .craft-values-grid {
+        @apply grid grid-cols-1
+            sm:grid-cols-2
+            items-stretch
+            gap-x-6 lg:gap-x-8
+            gap-y-6 md:gap-y-8
+            w-full min-w-0
+            list-none m-0 p-0;
+    }
+
+
+    /* Individual value */
+
+    .craft-value {
+        @apply flex flex-col
+            items-start
+            min-w-0
+            border-t
+            border-brand-ivory/35
+            pt-4;
+    }
+
+
+    /* =================================
+    CORE VALUES TYPOGRAPHY MODIFIERS
+    ================================= */
+
+    .core-values-layout .craft-value-heading {
+        @apply text-xl lg:text-2xl
+            gap-3;
+    }
+
+    .core-values-layout .craft-value-description {
+        @apply text-xs lg:text-[13px]
+            leading-[1.8]
+            mt-2;
+    }
+
+    .core-values-layout .craft-value-icon {
+        @apply size-5 lg:size-6
             shrink-0
             text-brand-ivory;
     }
@@ -1780,6 +1902,130 @@
 
         .social-card-link:hover .social-platform-icon,
         .social-card-link:hover .social-action-arrow {
+            transform: none;
+        }
+
+    }
+
+    /* =================================
+        ABOUT PAGE: THE NEXT CHAPTER
+    ================================= */
+
+    .next-chapter-section {
+        @apply bg-brand-lilac/25;
+    }
+
+
+    /* Centred content container */
+
+    .next-chapter-content {
+        @apply flex flex-col
+            items-center
+            justify-center
+            text-center
+            max-w-4xl
+            mx-auto;
+    }
+
+
+    /* Section header */
+
+    .next-chapter-header {
+        @apply w-full;
+    }
+
+
+    /* Section description */
+
+    .next-chapter-description {
+        @apply font-body
+            text-[13px] lg:text-sm
+            font-normal
+            leading-[1.85]
+            text-brand-charcoal/75
+            max-w-2xl
+            mx-auto
+            mt-4;
+    }
+
+    /* =================================
+        NEXT CHAPTER ACTIONS
+    ================================= */
+
+    .next-chapter-actions {
+        @apply flex flex-col
+            sm:flex-row
+            flex-wrap
+            items-stretch
+            sm:items-center
+            justify-center
+            gap-3
+            w-full
+            sm:w-auto
+            mt-6;
+    }
+
+
+    /* Shared button modifier */
+
+    .next-chapter-button {
+        @apply inline-flex
+            items-center
+            justify-center
+            gap-3
+            font-body
+            text-xs
+            font-medium
+            px-5 py-3.5
+            w-full sm:w-auto
+            min-h-11;
+    }
+
+
+    /* Match primary and secondary button heights */
+
+    .next-chapter-button.btn-primary {
+        @apply border border-brand-burgundy
+            hover:border-brand-charcoal;
+    }
+
+
+    /* Button arrows */
+
+    .next-chapter-arrow {
+        @apply size-3.5
+            shrink-0
+            transition-transform
+            duration-300
+            ease-out;
+    }
+
+
+    /* Arrow hover animation */
+
+    .next-chapter-button:hover .next-chapter-arrow {
+        transform: translate(2px, -2px);
+    }
+
+    /* =================================
+        NEXT CHAPTER ACCESSIBILITY
+    ================================= */
+
+    .next-chapter-button:focus-visible {
+        @apply outline-2
+            outline-offset-4
+            outline-brand-burgundy;
+    }
+
+
+    @media (prefers-reduced-motion: reduce) {
+
+        .next-chapter-button,
+        .next-chapter-arrow {
+            transition: none;
+        }
+
+        .next-chapter-button:hover .next-chapter-arrow {
             transform: none;
         }
 
