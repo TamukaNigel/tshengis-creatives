@@ -126,7 +126,7 @@
     }
 
     /* =================================
-    HEADER AND NAVIGATION
+        HEADER AND NAVIGATION
     ================================= */
 
     .site-header {
@@ -1424,26 +1424,6 @@
             ease-out;
     }
 
-    @media (hover: hover) {
-
-        .craft-value:hover .craft-value-icon {
-            transform: translateY(-3px);
-        }
-
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-
-        .craft-value-icon {
-            transition: none;
-        }
-
-        .craft-value:hover .craft-value-icon {
-            transform: none;
-        }
-
-    }
-
     /* =================================
         SECTION 05: FREQUENTLY ASKED QUESTIONS
     ================================= */
@@ -1824,89 +1804,6 @@
     }
 
     /* =================================
-        REDUCED MOTION ACCESSIBILITY
-    ================================= */
-
-    @media (prefers-reduced-motion: reduce) {
-
-        .creation-image,
-        .previous-creation-link,
-        .previous-creation-link svg {
-            transition: none;
-        }
-
-        .creation-card:hover .creation-image,
-        .previous-creation-link:hover svg {
-            transform: none;
-        }
-
-        .our-story-link,
-        .our-story-link svg {
-            transition: none;
-        }
-
-        .our-story-link:hover svg {
-            transform: none;
-        }
-
-        .image-card--interactive .image-card-media img {
-            transition: none;
-        }
-
-        .image-card--interactive:hover
-        .image-card-media img {
-            transform: none;
-        }
-
-        .hero-btn-primary,
-        .hero-btn-secondary,
-        .hero-action-arrow {
-            transition: none;
-        }
-
-        .hero-btn-primary:hover .hero-action-arrow,
-        .hero-btn-secondary:hover .hero-action-arrow {
-            transform: none;
-        }
-
-        .shop-category-card,
-        .shop-category-button,
-        .shop-category-button svg {
-            transition: none;
-        }
-
-        .shop-category-button:hover svg {
-            transform: none;
-        }
-
-        .faq-question,
-        .faq-icon::after,
-        .faq-answer a {
-            transition: none;
-        }
-
-        .faq-item[open] .faq-answer {
-            animation: none;
-        }
-
-        .faq-item::details-content {
-            transition: none;
-        }
-
-        .social-card,
-        .social-platform-icon,
-        .social-action-arrow {
-            transition: none;
-        }
-
-        .social-card-link:hover .social-platform-icon,
-        .social-card-link:hover .social-action-arrow {
-            transform: none;
-        }
-
-    }
-
-    /* =================================
         ABOUT PAGE: THE NEXT CHAPTER
     ================================= */
 
@@ -2014,20 +1911,6 @@
         @apply outline-2
             outline-offset-4
             outline-brand-burgundy;
-    }
-
-
-    @media (prefers-reduced-motion: reduce) {
-
-        .next-chapter-button,
-        .next-chapter-arrow {
-            transition: none;
-        }
-
-        .next-chapter-button:hover .next-chapter-arrow {
-            transform: none;
-        }
-
     }
 
     /* =================================
@@ -2585,23 +2468,6 @@
     }
 
 
-    /* Hover interactions */
-
-    @media (hover: hover) {
-
-        .contact-social-link:hover .contact-social-icon {
-            transform: scale(1.1);
-        }
-
-        .contact-social-link:hover .contact-social-action svg {
-            transform: translate(2px, -2px);
-        }
-
-        .contact-social-link:hover h3 {
-            @apply text-brand-burgundy;
-        }
-
-    }
     /* =================================
         CONTACT ENQUIRY HELP CARD
     ================================= */
@@ -2648,45 +2514,23 @@
             outline-brand-burgundy;
     }
 
+    /* =================================
+        FAQ SECTION BACKGROUND MODIFIERS
+    ================================= */
 
-    /* Respect reduced motion preferences */
-
-    @media (prefers-reduced-motion: reduce) {
-
-        .contact-input,
-        .contact-submit,
-        .contact-submit svg,
-        .contact-social-icon,
-        .contact-social-action svg,
-        .contact-map-link {
-            transition: none;
-        }
-
-        .contact-social-link:hover .contact-social-icon,
-        .contact-social-link:hover .contact-social-action svg,
-        .contact-submit:hover svg {
-            transform: none;
-        }
-
+    .faq-section--ivory {
+        @apply bg-brand-soft-ivory;
     }
 
-    /* =================================
-   FAQ SECTION BACKGROUND MODIFIERS
-================================= */
+    .faq-section--lilac {
+        @apply bg-brand-lilac/25;
+    }
 
-.faq-section--ivory {
-    @apply bg-brand-soft-ivory;
-}
+    /* Optional compact spacing for dedicated FAQ page */
 
-.faq-section--lilac {
-    @apply bg-brand-lilac/25;
-}
-
-/* Optional compact spacing for dedicated FAQ page */
-
-.faq-section--compact {
-    @apply py-12 md:py-16;
-}
+    .faq-section--compact {
+        @apply py-12 md:py-16;
+    }
 
     /* =================================
         FOOTER BRAND INFORMATION
@@ -2915,44 +2759,6 @@
         scroll-margin-top: 24px;
     }
 
-    @media (hover: hover) {
-
-        .faq-social-links a:hover svg {
-            transform: translateY(-2px);
-        }
-
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-
-        .faq-social-links a,
-        .faq-social-links svg {
-            transition: none;
-        }
-
-        .faq-social-links a:hover svg {
-            transform: none;
-        }
-
-    }
-
-    @media (hover: hover) {
-
-        .creation-card:hover .creation-image {
-            transform: scale(1.04);
-        }
-
-    }
-
-    @media (hover: hover) {
-
-        .image-card--interactive:hover
-        .image-card-media img {
-            transform: scale(1.035);
-        }
-
-    }
-
     .image-card--interactive:focus-within {
         @apply outline-2
             outline-offset-4
@@ -3165,27 +2971,6 @@
             outline-brand-lilac;
     }
 
-    /* Respect reduced motion preferences */
-
-    @media (prefers-reduced-motion: reduce) {
-
-        .footer-links a,
-        .footer-links a::after,
-        .footer-social-link,
-        .footer-social-link svg,
-        .footer-map-caption a,
-        .footer-map-caption svg,
-        .footer-map-container iframe {
-            transition: none;
-        }
-
-        .footer-social-link:hover svg,
-        .footer-map-caption a:hover svg {
-            transform: none;
-        }
-
-    }
-
     /* =================================
         MOBILE RESPONSIVENESS
     ================================= */
@@ -3246,11 +3031,41 @@
         }
     }
 
+    
     /* =================================
-        SOCIAL CARD INTERACTIONS
+        HOVER INTERACTIONS
     ================================= */
 
     @media (hover: hover) {
+
+        .craft-value:hover .craft-value-icon {
+            transform: translateY(-3px);
+        }
+
+        .contact-social-link:hover .contact-social-icon {
+            transform: scale(1.1);
+        }
+
+        .contact-social-link:hover .contact-social-action svg {
+            transform: translate(2px, -2px);
+        }
+
+        .contact-social-link:hover h3 {
+            @apply text-brand-burgundy;
+        }
+
+        .faq-social-links a:hover svg {
+            transform: translateY(-2px);
+        }
+
+        .creation-card:hover .creation-image {
+            transform: scale(1.04);
+        }
+
+        .image-card--interactive:hover
+        .image-card-media img {
+            transform: scale(1.035);
+        }
 
         .social-card:hover {
             @apply bg-brand-soft-ivory
@@ -3263,6 +3078,159 @@
 
         .social-card-link:hover .social-action-arrow {
             transform: translate(2px, -2px);
+        }
+
+    }
+
+    /* =================================
+        REDUCED MOTION ACCESSIBILITY
+    ================================= */
+
+    @media (prefers-reduced-motion: reduce) {
+
+        .creation-image,
+        .previous-creation-link,
+        .previous-creation-link svg {
+            transition: none;
+        }
+
+        .creation-card:hover .creation-image,
+        .previous-creation-link:hover svg {
+            transform: none;
+        }
+
+        .our-story-link,
+        .our-story-link svg {
+            transition: none;
+        }
+
+        .our-story-link:hover svg {
+            transform: none;
+        }
+
+        .image-card--interactive .image-card-media img {
+            transition: none;
+        }
+
+        .image-card--interactive:hover
+        .image-card-media img {
+            transform: none;
+        }
+
+        .hero-btn-primary,
+        .hero-btn-secondary,
+        .hero-action-arrow {
+            transition: none;
+        }
+
+        .hero-btn-primary:hover .hero-action-arrow,
+        .hero-btn-secondary:hover .hero-action-arrow {
+            transform: none;
+        }
+
+        .shop-category-card,
+        .shop-category-button,
+        .shop-category-button svg {
+            transition: none;
+        }
+
+        .shop-category-button:hover svg {
+            transform: none;
+        }
+
+        .faq-question,
+        .faq-icon::after,
+        .faq-answer a {
+            transition: none;
+        }
+
+        .faq-item[open] .faq-answer {
+            animation: none;
+        }
+
+        .faq-item::details-content {
+            transition: none;
+        }
+
+        .social-card,
+        .social-platform-icon,
+        .social-action-arrow {
+            transition: none;
+        }
+
+        .social-card-link:hover .social-platform-icon,
+        .social-card-link:hover .social-action-arrow {
+            transform: none;
+        }
+
+        .craft-value-icon {
+            transition: none;
+        }
+
+        .craft-value:hover .craft-value-icon {
+            transform: none;
+        }
+
+        .next-chapter-button,
+        .next-chapter-arrow {
+            transition: none;
+        }
+
+        .next-chapter-button:hover .next-chapter-arrow {
+            transform: none;
+        }
+
+        .contact-input,
+        .contact-submit,
+        .contact-submit svg,
+        .contact-social-icon,
+        .contact-social-action svg,
+        .contact-map-link {
+            transition: none;
+        }
+
+        .contact-social-link:hover .contact-social-icon,
+        .contact-social-link:hover .contact-social-action svg,
+        .contact-submit:hover svg {
+            transform: none;
+        }
+
+        .faq-social-links a,
+        .faq-social-links svg {
+            transition: none;
+        }
+
+        .faq-social-links a:hover svg {
+            transform: none;
+        }
+
+        .footer-links a,
+        .footer-links a::after,
+        .footer-social-link,
+        .footer-social-link svg,
+        .footer-map-caption a,
+        .footer-map-caption svg,
+        .footer-map-container iframe {
+            transition: none;
+        }
+
+        .footer-social-link:hover svg,
+        .footer-map-caption a:hover svg {
+            transform: none;
+        }
+
+        .nav-link,
+        .nav-link::after,
+        .mobile-menu-toggle {
+
+            transition: none;
+
+        }
+
+        .mobile-navigation:not(.hidden) {
+
+            animation: none;
+
         }
 
     }
@@ -3417,7 +3385,7 @@
 }
 
 /* =================================
-    REDUCED MOTION ACCESSIBILITY
+    GLOBAL REDUCED MOTION ACCESSIBILITY
 ================================= */
 
 @media (prefers-reduced-motion: reduce) {
@@ -3425,20 +3393,6 @@
     html {
 
         scroll-behavior: auto;
-
-    }
-
-    .nav-link,
-    .nav-link::after,
-    .mobile-menu-toggle {
-
-        transition: none;
-
-    }
-
-    .mobile-navigation:not(.hidden) {
-
-        animation: none;
 
     }
 
@@ -3473,7 +3427,7 @@
 }
 
 /* =================================
-   PROGRESSIVE FAQ HEIGHT ANIMATION
+    PROGRESSIVE FAQ HEIGHT ANIMATION
 ================================= */
 
 @supports selector(details::details-content) {
