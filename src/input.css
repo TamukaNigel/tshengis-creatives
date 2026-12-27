@@ -2744,13 +2744,13 @@
     }
 
     .faq-category-links a:hover {
-        @apply border-brand-charcoal;
+        @apply border-brand-white;
     }
 
     .faq-category-links a:focus-visible {
         @apply outline-2
             outline-offset-4
-            outline-brand-charcoal;
+            outline-brand-white;
     }
 
     /* Space when navigating to a category */
@@ -2962,6 +2962,87 @@
     }
 
     /* =================================
+        HERO CONTACT INFORMATION
+    ================================= */
+
+    .hero-contact-details {
+        @apply flex flex-wrap
+            items-start
+            gap-x-8 gap-y-5
+            lg:gap-x-10
+            border-t
+            border-brand-burgundy/15
+            pt-6 mt-8
+            not-italic;
+    }
+
+
+    /* Contact link */
+
+    .hero-contact-link {
+        @apply flex items-center
+            gap-3
+            min-w-0
+            text-brand-burgundy
+            transition-colors
+            duration-300;
+    }
+
+
+    /* Contact icons */
+
+    .hero-contact-icon {
+        @apply size-6
+            md:size-7
+            shrink-0
+            transition-transform
+            duration-300;
+    }
+
+
+    /* Contact content */
+
+    .hero-contact-content {
+        @apply flex flex-col
+            gap-1
+            min-w-0;
+    }
+
+
+    /* Contact labels */
+
+    .hero-contact-label {
+        @apply font-body
+            text-[10px]
+            font-medium
+            uppercase
+            tracking-[0.15em]
+            text-brand-burgundy;
+    }
+
+
+    /* Contact details */
+
+    .hero-contact-value {
+        @apply font-body
+            text-xs md:text-sm
+            font-normal
+            leading-relaxed
+            text-brand-charcoal/80;
+
+        overflow-wrap: anywhere;
+    }
+
+
+    /* Keyboard accessibility */
+
+    .hero-contact-link:focus-visible {
+        @apply outline-2
+            outline-offset-4
+            outline-brand-burgundy;
+    }
+
+    /* =================================
         FOOTER ACCESSIBILITY
     ================================= */
 
@@ -3078,6 +3159,16 @@
 
         .social-card-link:hover .social-action-arrow {
             transform: translate(2px, -2px);
+        }
+
+        /* Hero contact information */
+
+        .hero-contact-link:hover .hero-contact-icon {
+            transform: translateY(-2px);
+        }
+
+        .hero-contact-link:hover .hero-contact-value {
+            @apply text-brand-burgundy;
         }
 
     }
@@ -3231,6 +3322,15 @@
 
             animation: none;
 
+        }
+
+        .hero-contact-link,
+        .hero-contact-icon {
+            transition: none;
+        }
+
+        .hero-contact-link:hover .hero-contact-icon {
+            transform: none;
         }
 
     }
