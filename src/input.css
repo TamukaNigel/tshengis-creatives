@@ -1277,7 +1277,6 @@
         @apply mb-6;
     }
 
-
     /* Override the global eyebrow colour */
 
     .our-craft-header .section-eyebrow {
@@ -2063,6 +2062,633 @@
     }
 
     /* =================================
+        CONTACT PAGE: ENQUIRIES
+    ================================= */
+
+    .contact-section {
+        @apply bg-brand-white;
+    }
+
+    /* Main contact grid */
+
+    .contact-grid {
+        @apply grid grid-cols-1
+            lg:grid-cols-[1.6fr_1fr]
+            items-start
+            gap-6 md:gap-8 lg:gap-10;
+    }
+
+    /* Contact sidebar */
+
+    .contact-sidebar {
+        @apply flex flex-col
+            gap-5
+            w-full min-w-0;
+    }
+
+    /* =================================
+        CONTACT FORM CARD
+    ================================= */
+
+    .contact-form-card {
+        @apply w-full min-w-0
+            bg-brand-white
+            border border-brand-charcoal/15
+            p-5 sm:p-7 lg:p-9;
+    }
+
+
+    /* Form introduction */
+
+    .contact-form-header {
+        @apply mb-7;
+    }
+
+
+    /* Adjust global section heading */
+
+    .contact-form-header .section-heading {
+        @apply text-3xl sm:text-4xl lg:text-5xl;
+    }
+
+
+    /* Required fields note */
+
+    .contact-form-introduction {
+        @apply font-body
+            text-xs
+            leading-relaxed
+            text-brand-charcoal/70
+            mt-3;
+    }
+
+    /* =================================
+        CONTACT FORM LAYOUT
+    ================================= */
+
+    .contact-form {
+        @apply flex flex-col
+            gap-5;
+    }
+
+
+    /* Name and email row */
+
+    .contact-form-row {
+        @apply grid grid-cols-1
+            sm:grid-cols-2
+            gap-4;
+    }
+
+
+    /* Individual form group */
+
+    .contact-form-group {
+        @apply flex flex-col
+            gap-2
+            min-w-0;
+    }
+
+
+    /* Form labels */
+
+    .contact-form-group label {
+        @apply font-body
+            text-xs
+            font-medium
+            leading-relaxed
+            text-brand-charcoal;
+    }
+
+    /* =================================
+        CONTACT FORM INPUTS
+    ================================= */
+
+    .contact-input {
+        @apply block
+            w-full min-w-0
+            bg-brand-white
+            border border-brand-charcoal/30
+            rounded-[2px]
+            px-3.5 py-3
+            font-body
+            text-sm
+            font-normal
+            leading-relaxed
+            text-brand-charcoal
+            outline-none
+            transition-colors
+            duration-300;
+
+        min-height: 44px;
+    }
+
+
+    /* Placeholder text */
+
+    .contact-input::placeholder {
+        @apply text-brand-charcoal/50;
+    }
+
+
+    /* Input hover state */
+
+    .contact-input:hover {
+        @apply border-brand-burgundy/60;
+    }
+
+
+    /* Input focus state */
+
+    .contact-input:focus {
+        @apply border-brand-burgundy
+            ring-2 ring-brand-lilac/30;
+    }
+
+    /* =================================
+    CONTACT FORM SELECT
+    ================================= */
+
+    .contact-select-wrapper {
+        @apply relative w-full;
+    }
+
+    .contact-select {
+        @apply appearance-none
+            cursor-pointer
+            pr-10;
+    }
+
+
+    /* Custom dropdown arrow */
+
+    .contact-select-icon {
+        @apply absolute
+            right-3.5
+            top-1/2
+            -translate-y-1/2
+            size-4
+            text-brand-burgundy
+            pointer-events-none;
+    }
+
+
+    /* =================================
+    MESSAGE TEXTAREA
+    ================================= */
+
+    .contact-textarea {
+        @apply resize-y
+            min-h-[150px]
+            leading-relaxed;
+    }
+
+    /* =================================
+        CONTACT FORM PRIVACY CONSENT
+    ================================= */
+
+    .contact-consent {
+        @apply flex items-start
+            gap-2.5
+            mt-1;
+    }
+
+
+    /* Checkbox */
+
+    .contact-consent input[type="checkbox"] {
+        @apply size-4
+            shrink-0
+            cursor-pointer
+            mt-0.5;
+
+        accent-color: var(--color-brand-burgundy);
+    }
+
+
+    /* Consent text */
+
+    .contact-consent label {
+        @apply font-body
+            text-[11px] lg:text-xs
+            font-normal
+            leading-[1.8]
+            text-brand-charcoal/75
+            cursor-pointer;
+    }
+
+
+    /* Privacy policy link */
+
+    .contact-consent a {
+        @apply text-brand-burgundy
+            underline
+            underline-offset-2
+            transition-colors
+            duration-300
+            hover:text-brand-charcoal;
+    }
+
+    /* =================================
+        CONTACT FORM SUBMIT BUTTON
+    ================================= */
+
+    .contact-submit {
+        @apply inline-flex
+            items-center
+            justify-center
+            gap-3
+            w-full sm:w-fit
+            min-h-11
+            px-5 py-3
+            font-body
+            text-xs
+            font-medium;
+    }
+
+
+    /* Submit button arrow */
+
+    .contact-submit svg {
+        @apply size-3.5
+            shrink-0
+            transition-transform
+            duration-300;
+    }
+
+    .contact-submit:hover svg {
+        transform: translate(2px, -2px);
+    }
+
+
+    /* Disabled submission state */
+
+    .contact-submit:disabled {
+        @apply opacity-60
+            cursor-not-allowed;
+    }
+
+
+    /* Form response message */
+
+    #contact-form-status {
+        @apply font-body
+            text-xs
+            leading-relaxed;
+    }
+
+    #contact-form-status:empty {
+        @apply hidden;
+    }
+
+    /* =================================
+        CONTACT INFORMATION CARD
+    ================================= */
+
+    .contact-information-card {
+        @apply bg-brand-lilac/25
+            w-full min-w-0
+            p-5 md:p-7;
+    }
+
+
+    /* Information header */
+
+    .contact-information-header {
+        @apply mb-5;
+    }
+
+
+    /* Information heading */
+
+    .contact-information-heading {
+        @apply font-display
+            text-2xl md:text-3xl
+            font-medium
+            text-brand-burgundy
+            leading-tight
+            mt-2;
+    }
+
+
+    /* Information rows */
+
+    .contact-information-item {
+        @apply border-b
+            border-brand-burgundy/10
+            py-4;
+    }
+
+    .contact-information-item:last-child {
+        @apply border-b-0 pb-0;
+    }
+
+    /* =================================
+        CONTACT INFORMATION TYPOGRAPHY
+    ================================= */
+
+    .contact-information-title {
+        @apply flex items-center
+            gap-2
+            mb-2;
+    }
+
+
+    /* Location and working hours headings */
+
+    .contact-information-title h3 {
+        @apply font-body
+            text-xs lg:text-[13px]
+            font-medium
+            leading-relaxed
+            text-brand-charcoal;
+    }
+
+
+    /* Information icons */
+
+    .contact-information-icon {
+        @apply size-5
+            shrink-0
+            text-brand-burgundy;
+    }
+
+
+    /* Supporting information */
+
+    .contact-information-text {
+        @apply font-body
+            text-xs lg:text-[13px]
+            font-normal
+            not-italic
+            leading-[1.8]
+            text-brand-charcoal/75;
+    }
+
+
+    /* Map link */
+
+    .contact-map-link {
+        @apply inline-block
+            font-body
+            text-[11px]
+            font-medium
+            text-brand-burgundy
+            mt-2
+            transition-colors
+            duration-300
+            hover:text-brand-charcoal;
+    }
+
+    /* =================================
+        CONTACT WORKING HOURS
+    ================================= */
+
+    .contact-working-hours {
+        @apply flex flex-col
+            gap-2
+            mt-3;
+    }
+
+
+    /* Individual working hours row */
+
+    .contact-hours-row {
+        @apply flex flex-wrap
+            items-center
+            justify-between
+            gap-x-3 gap-y-1
+            font-body
+            text-[11px] lg:text-xs
+            leading-relaxed
+            pb-2
+            border-b
+            border-brand-burgundy/10;
+    }
+
+    .contact-hours-row:last-child {
+        @apply border-b-0 pb-0;
+    }
+
+
+    /* Days */
+
+    .contact-hours-row dt {
+        @apply text-brand-charcoal/75;
+    }
+
+
+    /* Opening and closing times */
+
+    .contact-hours-row dd {
+        @apply text-brand-burgundy
+            font-medium
+            m-0
+            whitespace-nowrap;
+    }
+
+
+    /* Closed days */
+
+    .contact-hours-closed {
+        @apply text-brand-burgundy
+            font-medium;
+    }
+
+
+    /* Time zone note */
+
+    .contact-hours-note {
+        @apply font-body
+            text-[10px]
+            leading-relaxed
+            text-brand-charcoal/65
+            mt-3;
+    }
+    /* =================================
+        CONTACT SOCIAL MEDIA LINKS
+    ================================= */
+
+    .contact-social-link {
+        @apply flex
+            items-center
+            gap-3
+            w-full
+            min-w-0;
+    }
+
+
+    /* Social platform icon */
+
+    .contact-social-icon {
+        @apply size-6
+            shrink-0
+            text-brand-burgundy
+            transition-transform
+            duration-300;
+    }
+
+
+    /* Social platform information */
+
+    .contact-social-details {
+        @apply flex-1 min-w-0;
+    }
+
+
+    /* Platform heading */
+
+    .contact-social-details h3 {
+        @apply font-body
+            text-xs lg:text-[13px]
+            font-medium
+            leading-relaxed
+            text-brand-charcoal;
+    }
+
+
+    /* Platform username */
+
+    .contact-social-details p {
+        @apply font-body
+            text-[11px] lg:text-xs
+            font-normal
+            leading-relaxed
+            text-brand-charcoal/70
+            mt-1;
+
+        overflow-wrap: anywhere;
+    }
+
+
+    /* Visit or shop action */
+
+    .contact-social-action {
+        @apply inline-flex
+            items-center
+            gap-1
+            shrink-0
+            font-body
+            text-[11px]
+            font-medium
+            text-brand-burgundy;
+    }
+
+
+    /* External link arrow */
+
+    .contact-social-action svg {
+        @apply size-3.5
+            shrink-0
+            transition-transform
+            duration-300;
+    }
+
+
+    /* Hover interactions */
+
+    @media (hover: hover) {
+
+        .contact-social-link:hover .contact-social-icon {
+            transform: scale(1.1);
+        }
+
+        .contact-social-link:hover .contact-social-action svg {
+            transform: translate(2px, -2px);
+        }
+
+        .contact-social-link:hover h3 {
+            @apply text-brand-burgundy;
+        }
+
+    }
+    /* =================================
+        CONTACT ENQUIRY HELP CARD
+    ================================= */
+
+    .contact-help-card {
+        @apply bg-brand-soft-ivory
+            p-5 md:p-7;
+    }
+
+
+    /* Help card heading */
+
+    .contact-help-card h2 {
+        @apply font-display
+            text-2xl md:text-[1.75rem]
+            font-medium
+            leading-tight
+            text-brand-burgundy;
+    }
+
+
+    /* Help card description */
+
+    .contact-help-card p {
+        @apply font-body
+            text-xs lg:text-[13px]
+            font-normal
+            leading-[1.8]
+            text-brand-charcoal/75
+            mt-3;
+    }
+
+    /* =================================
+    CONTACT PAGE ACCESSIBILITY
+    ================================= */
+
+    .contact-submit:focus-visible,
+    .contact-social-link:focus-visible,
+    .contact-map-link:focus-visible,
+    .contact-consent a:focus-visible,
+    .contact-consent input:focus-visible {
+        @apply outline-2
+            outline-offset-4
+            outline-brand-burgundy;
+    }
+
+
+    /* Respect reduced motion preferences */
+
+    @media (prefers-reduced-motion: reduce) {
+
+        .contact-input,
+        .contact-submit,
+        .contact-submit svg,
+        .contact-social-icon,
+        .contact-social-action svg,
+        .contact-map-link {
+            transition: none;
+        }
+
+        .contact-social-link:hover .contact-social-icon,
+        .contact-social-link:hover .contact-social-action svg,
+        .contact-submit:hover svg {
+            transform: none;
+        }
+
+    }
+
+    /* =================================
+   FAQ SECTION BACKGROUND MODIFIERS
+================================= */
+
+.faq-section--ivory {
+    @apply bg-brand-soft-ivory;
+}
+
+.faq-section--lilac {
+    @apply bg-brand-lilac/25;
+}
+
+/* Optional compact spacing for dedicated FAQ page */
+
+.faq-section--compact {
+    @apply py-12 md:py-16;
+}
+
+    /* =================================
         FOOTER BRAND INFORMATION
     ================================= */
 
@@ -2212,6 +2838,103 @@
     }
 
     /* Subtle image zoom */
+
+    /* =================================
+        FAQ SOCIAL MEDIA LINKS
+    ================================= */
+
+    .faq-social-links {
+        @apply flex flex-wrap
+            items-center
+            gap-x-5 gap-y-3
+            mt-4;
+    }
+
+    .faq-answer .faq-social-links a {
+        @apply inline-flex
+            items-center
+            gap-2
+            m-0
+            text-brand-burgundy
+            text-xs
+            font-medium
+            transition-colors
+            duration-300;
+    }
+
+    .faq-social-links svg {
+        @apply size-4
+            shrink-0
+            transition-transform
+            duration-300;
+    }
+
+    /* =================================
+        FAQ CATEGORY NAVIGATION
+    ================================= */
+
+    .faq-category-navigation {
+        @apply bg-brand-burgundy 
+            px-6 md:px-12 lg:px-20
+            py-5;
+    }
+
+    .faq-category-links {
+        @apply flex flex-wrap
+            items-center justify-center
+            gap-x-6 gap-y-3
+            lg:gap-x-10
+            list-none p-0;
+    }
+
+    .faq-category-links a {
+        @apply inline-block
+            font-body
+            text-xs md:text-[13px]
+            text-brand-white
+            border-b
+            border-transparent
+            pb-1
+            transition-colors
+            duration-300;
+    }
+
+    .faq-category-links a:hover {
+        @apply border-brand-charcoal;
+    }
+
+    .faq-category-links a:focus-visible {
+        @apply outline-2
+            outline-offset-4
+            outline-brand-charcoal;
+    }
+
+    /* Space when navigating to a category */
+
+    .faq-section {
+        scroll-margin-top: 24px;
+    }
+
+    @media (hover: hover) {
+
+        .faq-social-links a:hover svg {
+            transform: translateY(-2px);
+        }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+        .faq-social-links a,
+        .faq-social-links svg {
+            transition: none;
+        }
+
+        .faq-social-links a:hover svg {
+            transform: none;
+        }
+
+    }
 
     @media (hover: hover) {
 
