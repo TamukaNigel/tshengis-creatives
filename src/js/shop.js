@@ -11,6 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (!productGrid) return;
 
+    // All products
     const products = Array.from(
         productGrid.querySelectorAll("[data-product]")
     );
